@@ -31,10 +31,10 @@
         <span class="hidden sm:inline">Sunbelt AI Services LLC</span>
       </a>
       <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 text-sm text-slate-300">
+        <a href="#why-sais" class="hover:text-white transition">3-Year Math</a>
+        <a href="#walkthroughs" class="hover:text-white transition">Video Walkthroughs</a>
         <a href="#plans" class="hover:text-white transition">Subscription Plans</a>
-        <a href="https://founders.sunbeltaiservices.com/#walkthroughs" class="hover:text-white transition">Video Walkthroughs</a>
-        <a href="https://founders.sunbeltaiservices.com/#why-sais" class="hover:text-white transition">3-Year Math</a>
-        <a href="https://founders.sunbeltaiservices.com/#faq" class="hover:text-white transition">FAQ</a>
+        <a href="#faq" class="hover:text-white transition">FAQ</a>
       </nav>
       <a href="#plans" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-4 py-2 rounded-lg transition">
         See Subscription Plans
@@ -42,7 +42,7 @@
     </div>
   </header>
 
-  <!-- Hero Section (Adapted from Founders) -->
+  <!-- Hero Section -->
   <section class="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 border-b border-slate-800/80">
     <div class="max-w-5xl mx-auto text-center">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-700 text-amber-400 text-xs font-semibold uppercase tracking-wider mb-6">
@@ -69,8 +69,8 @@
         <a href="#plans" class="w-full sm:w-auto bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-base px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition">
           Choose Monthly or Annual
         </a>
-        <a href="https://founders.sunbeltaiservices.com/#pricing" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white border border-slate-700 font-semibold text-base px-8 py-4 rounded-xl transition">
-          Check State Lifetime Spots
+        <a href="#walkthroughs" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white border border-slate-700 font-semibold text-base px-8 py-4 rounded-xl transition">
+          Watch the Origin Story &amp; Demo
         </a>
       </div>
 
@@ -88,8 +88,125 @@
     </div>
   </section>
 
+  <!-- Origin Story & Walkthrough Videos Section -->
+  <section id="walkthroughs" class="py-16 sm:py-20 px-4 sm:px-6 bg-slate-900/40 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">See Your Private Email System Before You Spend a Dime</h2>
+        <p class="mt-3 text-slate-300">
+          Built by a 20-year biomedical technician and business owner tired of overpriced, bloated software. Watch why the platform was built, how login works, and how easy it is to run your own campaigns.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Video 1: Origin Story -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
+          <div class="aspect-video bg-slate-950 relative border-b border-slate-800">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Part 1: Escaping the Legacy Email Rent Trap"
+              class="w-full h-full object-contain bg-slate-950"
+            >
+              <source src="videos/why_I_built_sovereign_mailer.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Part 1 • Platform Origin Story</span>
+            <h3 class="text-xl font-bold text-white mt-1">Escaping the Legacy Email Rent Trap</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Learn how combining modern cloud infrastructure (Amazon SES + dedicated VPS isolation) helps reduce $600–$1,800/year in recurring email software bills while keeping your customer list strictly under your control.
+            </p>
+          </div>
+        </div>
+
+        <!-- Video 2: Login & Platform Tour -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
+          <div class="aspect-video bg-slate-950 relative border-b border-slate-800">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Part 2: From Login to Sending in Minutes"
+              class="w-full h-full object-contain bg-slate-950"
+            >
+              <source src="videos/sais_login.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Part 2 • Inside the App</span>
+            <h3 class="text-xl font-bold text-white mt-1">From Login to Sending in Minutes</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              See the clean, distraction-free interface in action—passwordless OTP login, drag-and-drop email builder, list management, and real-time delivery analytics with CSV export.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cost Comparison Table -->
+  <section id="why-sais" class="py-16 sm:py-20 px-4 sm:px-6 border-b border-slate-800">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">Do the 3-Year Math</h2>
+        <p class="mt-3 text-slate-300">
+          Compare legacy list-size billing against a flat-rate single-tenant deployment through Sunbelt AI Services LLC.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-800">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900 border-b border-slate-800 text-sm">
+              <th class="py-4 px-6 font-semibold text-slate-300">Feature</th>
+              <th class="py-4 px-6 font-semibold text-slate-400">Mailchimp / Constant Contact</th>
+              <th class="py-4 px-6 font-bold text-amber-400 bg-amber-500/5">SAIS Monthly ($35/mo)</th>
+              <th class="py-4 px-6 font-bold text-emerald-400">SAIS Annual ($350/yr)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            <tr>
+              <td class="py-4 px-6 font-medium text-white">Software Fee</td>
+              <td class="py-4 px-6 text-slate-400">$50 – $150+/month (rises with list size)</td>
+              <td class="py-4 px-6 font-bold text-white bg-amber-500/5">$35/month (flat rate)</td>
+              <td class="py-4 px-6 font-bold text-emerald-400">$350/year (2 months free)</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-medium text-white">3-Year Software Cost</td>
+              <td class="py-4 px-6 text-rose-400 font-semibold">$1,800 – $5,400+</td>
+              <td class="py-4 px-6 text-slate-200 bg-amber-500/5">$1,260</td>
+              <td class="py-4 px-6 font-bold text-white">$1,050</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-medium text-white">Server &amp; Data Isolation</td>
+              <td class="py-4 px-6 text-slate-400">Shared multi-tenant pool</td>
+              <td class="py-4 px-6 text-slate-200 bg-amber-500/5">Private single-tenant VPS instance</td>
+              <td class="py-4 px-6 text-slate-200">Private single-tenant VPS instance</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-medium text-white">Setup &amp; List Cleaning</td>
+              <td class="py-4 px-6 text-slate-400">Do it yourself or pay extra</td>
+              <td class="py-4 px-6 text-slate-200 bg-amber-500/5">Done-For-You 1-on-1 setup &amp; DeBounce clean</td>
+              <td class="py-4 px-6 text-slate-200">Done-For-You 1-on-1 setup &amp; DeBounce clean</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-medium text-white">Base EU Hetzner CX23 VPS</td>
+              <td class="py-4 px-6 text-slate-400">Baked into high monthly markups</td>
+              <td class="py-4 px-6 text-slate-200 bg-amber-500/5">First 3 months included (~$7/mo direct thereafter) + AWS SES</td>
+              <td class="py-4 px-6 text-slate-200">First 6 months included (~$7/mo direct thereafter) + AWS SES</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <!-- Subscription Plans -->
-  <section id="plans" class="py-16 sm:py-20 px-4 sm:px-6 border-b border-slate-800">
+  <section id="plans" class="py-16 sm:py-20 px-4 sm:px-6 bg-slate-900/40 border-b border-slate-800">
     <div class="max-w-5xl mx-auto">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Flat-Rate Single-Tenant Subscriptions</h2>
@@ -199,23 +316,108 @@
     </div>
   </section>
 
+  <!-- How Onboarding Works (3 Steps) -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 border-b border-slate-800">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-bold text-white">How Your Setup Works (Zero Tech Headaches)</h2>
+        <p class="mt-2 text-slate-300 text-sm">You don't have to configure servers or wrestle with DNS settings alone—and your existing list stays safe during cutover.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-white text-lg">Choose Your Plan &amp; Submit Intake</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Pick Monthly ($35/mo) or Annual ($350/yr), complete Stripe Checkout, and share your business name, sending domain, and contact CSV list.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-white text-lg">We Clean &amp; Build Your Server</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Typically within 24–48 hours after verification, we scrub bad addresses from your list, deploy your private single-tenant server, and prepare your domain verification records.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-white text-lg">5-Minute DNS Check &amp; Go Live</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            We verify SPF, DKIM, DMARC, and bounce handling so major inbox providers recognize your mail, hand over your login, and you're ready to send—with full CSV export anytime.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Subscription-Specific) -->
+  <section id="faq" class="py-16 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-white text-center mb-10">Straight Answers About the Subscription</h2>
+
+      <div class="space-y-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">What is the difference between Monthly ($35/mo) and Annual ($350/yr)?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Both plans give you the exact same isolated, single-tenant email system with unlimited contacts and sending. The <strong class="text-white">Monthly</strong> plan includes your first <strong class="text-white">3 months</strong> of base EU Hetzner CX23 VPS hosting. The <strong class="text-white">Annual</strong> plan gives you 2 months free (saving $70/year compared to monthly) and extends your included base VPS hosting to <strong class="text-white">6 months</strong>.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">Are there any hidden list-size fees or sending caps?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            No. Your software subscription stays flat at $35/month or $350/year regardless of how big your subscriber list grows. After your included 3- or 6-month hosting window, you pay your hosting provider directly (starting around ~$7/month for standard CX23 server sizing) plus your own Amazon SES usage (~$0.10 per 1,000 emails) directly to AWS.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">Can I add a second instance for another location or brand?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Yes. Check the "additional instance" box above checkout and enter a distinct slug and sending domain. Each subscription provisions its own completely isolated single-tenant server and database. For larger multi-location rollouts, contact <a href="mailto:support@sunbeltaiservices.com" class="text-amber-400 hover:underline">support@sunbeltaiservices.com</a> for custom multi-seat licensing.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">Who owns the underlying software?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Sunbelt AI Services LLC is an authorized white-label seller and deployment partner. Your subscription grants a non-transferable usage license to operate the platform on your own dedicated single-tenant instance; all underlying software intellectual property remains owned by its licensor.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">How does cancellation and refunding work?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            You can cancel your recurring subscription anytime before your next billing cycle. Before we begin provisioning your VPS or running DeBounce list cleaning credits, you may request a full refund. Once provisioning begins, subscription fees are non-refundable for the current billing period—review our <a href="refund.html" class="text-amber-400 hover:underline">Refund &amp; Cancellation Policy</a> for full details.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-white">What happens to my customer contact list if I cancel?</h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Your data stays strictly inside your own single-tenant instance. You can export your full contact database to CSV anytime with one click before your billing period ends.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer class="border-t border-slate-800 py-10 px-4 sm:px-6 text-center text-xs text-slate-400">
     <p class="text-slate-200 font-semibold">Sunbelt AI Services LLC — Authorized White-Label Seller</p>
     <p class="mt-1">Texas, USA • Support: <a href="mailto:support@sunbeltaiservices.com" class="text-amber-400 hover:underline">support@sunbeltaiservices.com</a></p>
     <div class="mt-4 flex flex-wrap items-center justify-center gap-4 text-slate-400">
-      <a href="https://founders.sunbeltaiservices.com" class="hover:text-white hover:underline">Founders Offer</a>
+      <a href="terms.html" class="hover:text-white hover:underline">Terms of Service</a>
       <span>•</span>
-      <a href="https://founders.sunbeltaiservices.com/terms.html" class="hover:text-white hover:underline">Terms of Service</a>
+      <a href="privacy.html" class="hover:text-white hover:underline">Privacy Policy</a>
       <span>•</span>
-      <a href="https://founders.sunbeltaiservices.com/privacy.html" class="hover:text-white hover:underline">Privacy Policy</a>
-      <span>•</span>
-      <a href="https://founders.sunbeltaiservices.com/refund.html" class="hover:text-white hover:underline">Refund &amp; Cancellation Policy</a>
+      <a href="refund.html" class="hover:text-white hover:underline">Refund &amp; Cancellation Policy</a>
     </div>
     <p class="mt-4 text-slate-500">&copy; 2026 Sunbelt AI Services LLC. All rights reserved.</p>
   </footer>
 
-  <!-- Preview Modal (matches founders mock mode) -->
+  <!-- Preview Modal -->
   <div id="sub-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
     <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl">
       <h3 class="text-xl font-bold text-white">Subscription Checkout Payload</h3>
